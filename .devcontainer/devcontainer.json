@@ -1,4 +1,4 @@
 {
   "name": "Rust Dev",
-  "image": "mcr.microsoft.com/devcontainers/rust:2"
+  "image": "mcr.microsoft.com/devcontainers/rust:2-1-trixie"
 }
