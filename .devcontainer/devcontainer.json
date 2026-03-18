@@ -1,7 +1,4 @@
 {
   "name": "Rust Dev",
-  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
-  "features": {
-    "ghcr.io/devcontainers/features/rust:1": {}
-  }
+  "image": "mcr.microsoft.com/devcontainers/rust:2"
 }
